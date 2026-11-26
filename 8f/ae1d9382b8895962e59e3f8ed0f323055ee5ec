@@ -1,0 +1,14 @@
+Formula/betterbugs.rb
+  h_3130fd4db52ad2 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8fae1d9382b8895962e59e3f8ed0f323055ee5ec",
+  "prompts": {},
+  "humans": {
+    "h_3130fd4db52ad2": {
+      "author": "Mohit Mali <mohit@linearloop.io>"
+    }
+  }
+}
