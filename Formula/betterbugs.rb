@@ -3,15 +3,15 @@
 # Do not edit the placeholders by hand. For every release, the public repo's
 # publish workflow (packaging/public-repo/.github/workflows/publish.yml) runs
 # packaging/homebrew/render-formula.mjs, which downloads the published npm
-# tarball, computes its sha256, fills in 0.1.2 and cb77e78a4165c5bce0abc8bb60c32212e7983e0d2676451abfa26f903540759c, and
+# tarball, computes its sha256, fills in the version and sha256 placeholders, and
 # attaches the finished betterbugs.rb to the GitHub release. Copy that file to
 # Formula/betterbugs.rb in the tap repository:
 #   brew install betterbugs/tap/betterbugs
 class Betterbugs < Formula
   desc "BetterBugs CLI: read, file and act on bug reports from the terminal and CI"
   homepage "https://betterbugs.io"
-  url "https://registry.npmjs.org/@betterbugs/cli/-/cli-0.1.2.tgz"
-  sha256 "cb77e78a4165c5bce0abc8bb60c32212e7983e0d2676451abfa26f903540759c"
+  url "https://registry.npmjs.org/@betterbugs/cli/-/cli-0.1.3.tgz"
+  sha256 "2e8ff0ca7021ef6cea8717a7eb876772f390bc3833bba5d1bc81d5bbcc3d4137"
   license "MIT"
 
   depends_on "node"
