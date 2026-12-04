@@ -10,12 +10,13 @@
 class Betterbugs < Formula
   desc "BetterBugs CLI: read, file and act on bug reports from the terminal and CI"
   homepage "https://betterbugs.io"
-  url "https://registry.npmjs.org/@betterbugs/cli/-/cli-0.1.3.tgz"
-  sha256 "2e8ff0ca7021ef6cea8717a7eb876772f390bc3833bba5d1bc81d5bbcc3d4137"
+  url "https://registry.npmjs.org/@betterbugs/cli/-/cli-0.1.5.tgz"
+  sha256 "96c2ccc5dae44b7eba2d8de4f861e6c929bdd59bc76725615015fe9a04810d36"
   license "MIT"
 
   depends_on "node"
-  depends_on "ffmpeg" => :recommended
+  # Only `betterbugs get frames` needs it: `brew install betterbugs/tap/betterbugs --with-ffmpeg`.
+  depends_on "ffmpeg" => :optional
 
   def install
     system "npm", "install", *std_npm_args
